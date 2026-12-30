@@ -1,0 +1,57 @@
+
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "description": "Learn the fundamentals of React, components, JSX and how to build interactive user interfaces.",
+    "category": "Web Development",
+    "author": "John Doe",
+    "date": "2026-12-10",
+    "readTime": "5 min read"
+  },
+  {
+    "id": 2,
+    "title": "Understanding Java Programming",
+    "description": "Explore object-oriented programming, classes, objects, inheritance and Java fundamentals.",
+    "category": "Programming",
+    "author": "Sarah Smith",
+    "date": "2026-12-12",
+    "readTime": "7 min read"
+  },
+  {
+    "id": 3,
+    "title": "Introduction to Artificial Intelligence",
+    "description": "Discover how artificial intelligence works and how machine learning is transforming technology.",
+    "category": "Artificial Intelligence",
+    "author": "David Lee",
+    "date": "2026-12-15",
+    "readTime": "8 min read"
+  },
+  {
+    "id": 4,
+    "title": "Building Responsive Websites",
+    "description": "Learn how to create websites that adapt beautifully to desktops, tablets and mobile devices.",
+    "category": "Web Development",
+    "author": "John Doe",
+    "date": "2026-12-18",
+    "readTime": "6 min read"
+  },
+  {
+    "id": 5,
+    "title": "Python for Beginners",
+    "description": "A beginner-friendly guide to Python syntax, variables, loops, functions and programming.",
+    "category": "Programming",
+    "author": "Emily Brown",
+    "date": "2026-12-20",
+    "readTime": "4 min read"
+  },
+  {
+    "id": 6,
+    "title": "The Future of Machine Learning",
+    "description": "Understand machine learning applications, algorithms and their impact on everyday life.",
+    "category": "Artificial Intelligence",
+    "author": "David Lee",
+    "date": "2026-12-22",
+    "readTime": "9 min read"
+  }
+]
